@@ -1,4 +1,4 @@
-# @appneural/plugin-currency
+# @appneural/cli-plugin-currency
 
 plugin-currency plugin for APPNEURAL CLI
 
